@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "target": "es2020",
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "esModuleInterop": true,
+    "module": "NodeNext",               
+    "moduleResolution": "nodenext",      
+    "strict": true,
+    "skipLibCheck": true
+  }
+}
